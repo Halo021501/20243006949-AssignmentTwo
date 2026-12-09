@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Screen"
+    android:orientation="vertical">
+
+    <ImageView
+        style="@style/Logo"
+        android:contentDescription="@string/app_name" />
+
+    <TextView
+        style="@style/Heading"
+        android:text="@string/leaderboard" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="20dp"
+        android:layout_weight="9"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/PlayerRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar1"
+                style="@style/Avatar"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name1"
+                style="@style/PlayerName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score1"
+                style="@style/PlayerScore" />
+
+        </LinearLayout>
+
+        <LinearLayout style="@style/PlayerRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar2"
+                style="@style/Avatar"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name2"
+                style="@style/PlayerName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score2"
+                style="@style/PlayerScore" />
+
+        </LinearLayout>
+
+        <LinearLayout style="@style/PlayerRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar3"
+                style="@style/Avatar"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name3"
+                style="@style/PlayerName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score3"
+                style="@style/PlayerScore" />
+
+        </LinearLayout>
+
+        <LinearLayout style="@style/PlayerRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar4"
+                style="@style/Avatar"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name4"
+                style="@style/PlayerName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score4"
+                style="@style/PlayerScore" />
+
+        </LinearLayout>
+
+        <LinearLayout style="@style/PlayerRow">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar5"
+                style="@style/Avatar"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name5"
+                style="@style/PlayerName" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score5"
+                style="@style/PlayerScore" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

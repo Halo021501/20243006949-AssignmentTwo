@@ -15,4 +15,8 @@ public class MainActivity extends Activity {
     public void onClickPlay(View view) {
         startActivity(new Intent(this, GameActivity.class));
     }
+
+    public void onClickLeaderboard(View view) {
+        startActivity(new Intent(this, LeaderboardActivity.class));
+    }
 }
