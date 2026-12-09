@@ -52,6 +52,7 @@
             android:textAppearance="@android:style/TextAppearance.Material.Headline"
             android:textColor="@color/purple" />
 
+        <!-- Append new colours here and in the avatar array to preserve existing indices. -->
         <RadioGroup
             android:id="@+id/rg_avatar"
             android:layout_width="match_parent"
@@ -100,6 +101,7 @@
         <Button
             android:id="@+id/btn_submit"
             style="@style/GameButton"
+            android:onClick="onclickSubmit"
             android:text="@string/submit"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"

@@ -18,4 +18,7 @@
     <string name="mole">Mole</string>
     <string name="score_format">Score: %1$d</string>
     <string name="time_format">Time: %1$d</string>
+    <string name="choose_avatar">Select an avatar colour</string>
+    <string name="scored">%1$s scored:</string>
+    <string name="no_scores">No scores yet</string>
 </resources>
