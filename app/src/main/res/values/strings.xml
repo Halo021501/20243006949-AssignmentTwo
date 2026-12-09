@@ -6,4 +6,13 @@
     <string name="time_start">Time: 0</string>
     <string name="score_start">Score: 0</string>
     <string name="empty_hole">Empty hole</string>
+    <string name="enter_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="submit">Submit</string>
+    <string name="grey">Grey</string>
+    <string name="blue">Blue</string>
+    <string name="orange">Orange</string>
+    <string name="green">Green</string>
+    <string name="purple">Purple</string>
+    <string name="pink">Pink</string>
 </resources>
