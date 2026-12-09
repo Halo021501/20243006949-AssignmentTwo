@@ -14,6 +14,7 @@ public class LeaderboardActivity extends Activity {
         setContentView(R.layout.activity_leaderboard);
 
         Leaderboard scores = Leaderboard.getInstance();
+        scores.load(this);
         ArrayList<Player> players = scores.getLeaderboard();
         if (players.isEmpty()) {
             TextView message = findViewById(R.id.tv_leaderboard_name1);

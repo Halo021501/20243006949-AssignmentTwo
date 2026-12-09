@@ -10,10 +10,6 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 public class PlayerActivity extends Activity {
-    private static final int[] AVATARS = {
-        R.drawable.img_grey_mole, R.drawable.img_blue_mole, R.drawable.img_orange_mole,
-        R.drawable.img_green_mole, R.drawable.img_purple_mole, R.drawable.img_pink_mole
-    };
     private TextView tv_playerscore;
     private EditText et_playername;
     private RadioGroup rg_avatar;
@@ -31,6 +27,7 @@ public class PlayerActivity extends Activity {
         finalScore = getIntent().getIntExtra("score", 0);
         tv_playerscore.setText(getString(R.string.score_format, finalScore));
         leaderboardInstance = Leaderboard.getInstance();
+        leaderboardInstance.load(this);
     }
 
     public void onclickSubmit(View view) {
@@ -49,8 +46,9 @@ public class PlayerActivity extends Activity {
 
         view.setEnabled(false);
         int colour = rg_avatar.indexOfChild(rg_avatar.findViewById(checkedId));
-        Player player = new Player(name, getDrawable(AVATARS[colour]), finalScore);
+        Player player = new Player(name, colour, finalScore, this);
         leaderboardInstance.updateLeaderboard(player);
+        leaderboardInstance.save(this);
         startActivity(new Intent(this, LeaderboardActivity.class));
         finish();
     }
