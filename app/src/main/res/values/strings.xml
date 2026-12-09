@@ -15,4 +15,6 @@
     <string name="green">Green</string>
     <string name="purple">Purple</string>
     <string name="pink">Pink</string>
+    <string name="mole">Mole</string>
+    <string name="score_format">Score: %1$d</string>
 </resources>
