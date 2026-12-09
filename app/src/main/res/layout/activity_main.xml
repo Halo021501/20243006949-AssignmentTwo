@@ -21,6 +21,7 @@
         <Button
             android:id="@+id/btn_play_game"
             style="@style/GameButton"
+            android:onClick="onClickPlay"
             android:text="@string/play_game"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
