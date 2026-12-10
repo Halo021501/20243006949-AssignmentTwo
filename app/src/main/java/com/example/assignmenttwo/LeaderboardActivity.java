@@ -11,7 +11,11 @@ public class LeaderboardActivity extends Activity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_leaderboard);
+        if (getResources().getConfiguration().screenHeightDp < 520) {
+            setContentView(R.layout.leaderboard_scroll);
+        } else {
+            setContentView(R.layout.activity_leaderboard);
+        }
 
         Leaderboard scores = Leaderboard.getInstance();
         scores.load(this);

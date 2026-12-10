@@ -19,7 +19,11 @@ public class PlayerActivity extends Activity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_player);
+        if (getResources().getConfiguration().screenHeightDp < 760) {
+            setContentView(R.layout.player_scroll);
+        } else {
+            setContentView(R.layout.activity_player);
+        }
 
         tv_playerscore = findViewById(R.id.tv_playerscore);
         et_playername = findViewById(R.id.et_playername);
